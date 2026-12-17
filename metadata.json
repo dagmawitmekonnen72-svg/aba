@@ -1,0 +1,8 @@
+{
+  "name": "Still You — To The Man I Choose",
+  "description": "A personal, cinematic digital love letter and photo journal celebrating nearly five years of love, effort, and growing together across the distance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
